@@ -218,3 +218,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- QBi CAD additions ---
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Scratch build output
+build/
+tmp/
+
+# CAD tool backup / lock files
+*.FCStd1
+*.FCBak
+~$*
+*.bak
