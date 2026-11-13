@@ -1,0 +1,3 @@
+part_number,revision,category,description,status,notes
+QBi_ASM-001,A,ASM,full_robot,reserved,Full robot build
+QBi_ASM-002,A,ASM,Feetech_STS3215_Module,reserved,Servo + 2 brackets + mounting screws
