@@ -234,3 +234,6 @@ tmp/
 *.FCBak
 ~$*
 *.bak
+
+# Large CAD packages live in the Google Drive folder (see CAD_files_STEP&SW25/README.md)
+*.zip
