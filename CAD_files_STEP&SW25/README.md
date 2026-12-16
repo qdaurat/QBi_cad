@@ -16,4 +16,4 @@ This folder holds the neutral exports, which open in any CAD tool:
 | `QBi_3DP_STEP` | 3D-printed parts |
 | `QBi_3DP_STL` | 3D-printed parts, ready to slice |
 | `QBi_HDW_STEP` | Hardware: screws, nuts, inserts, standoffs, servo horns, squash-ball feet |
-| `QBi_ELE_STEP` | Electronics: Pi 5, servos, sensors, camera, lidar, battery, the PHAT board |
+| `QBi_ELE_STEP` | Electronics: Pi 5, servos, sensors, camera, battery, the PHAT board. The RPLidar C1 model shows the space kept for a 2D lidar; none is fitted in this release |
